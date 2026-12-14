@@ -1,0 +1,274 @@
+metric_code,metric_name,year,pct_gdp,is_preliminary
+bir_tax_effort,BIR Tax Effort,1986,6.755262405753642,False
+bir_tax_effort,BIR Tax Effort,1987,7.539081097664131,False
+bir_tax_effort,BIR Tax Effort,1988,7.000152753514562,False
+bir_tax_effort,BIR Tax Effort,1989,7.776081766159802,False
+bir_tax_effort,BIR Tax Effort,1990,8.468649691038234,False
+bir_tax_effort,BIR Tax Effort,1991,8.170026079347156,False
+bir_tax_effort,BIR Tax Effort,1992,8.686467780305424,False
+bir_tax_effort,BIR Tax Effort,1993,8.673632306413035,False
+bir_tax_effort,BIR Tax Effort,1994,9.6987967466983,False
+bir_tax_effort,BIR Tax Effort,1995,9.657105791722362,False
+bir_tax_effort,BIR Tax Effort,1996,10.509556152082173,False
+bir_tax_effort,BIR Tax Effort,1997,11.347076705591782,False
+bir_tax_effort,BIR Tax Effort,1998,11.068628232441668,False
+bir_tax_effort,BIR Tax Effort,1999,10.195970429401234,False
+bir_tax_effort,BIR Tax Effort,2000,9.75785031946915,False
+bir_tax_effort,BIR Tax Effort,2001,9.658063372371306,False
+bir_tax_effort,BIR Tax Effort,2002,9.068924935295756,False
+bir_tax_effort,BIR Tax Effort,2003,9.01588015466044,False
+bir_tax_effort,BIR Tax Effort,2004,8.793866012934632,False
+bir_tax_effort,BIR Tax Effort,2005,9.04271543533338,False
+bir_tax_effort,BIR Tax Effort,2006,9.964770010023587,False
+bir_tax_effort,BIR Tax Effort,2007,9.913597149396569,False
+bir_tax_effort,BIR Tax Effort,2008,9.671448410996407,False
+bir_tax_effort,BIR Tax Effort,2009,8.942184893933616,False
+bir_tax_effort,BIR Tax Effort,2010,8.751819879405033,False
+bir_tax_effort,BIR Tax Effort,2011,9.109678186695806,False
+bir_tax_effort,BIR Tax Effort,2012,9.564734899793963,False
+bir_tax_effort,BIR Tax Effort,2013,10.096275781215537,False
+bir_tax_effort,BIR Tax Effort,2014,10.106605269353768,False
+bir_tax_effort,BIR Tax Effort,2015,10.278871314880107,False
+bir_tax_effort,BIR Tax Effort,2016,10.35669106735814,False
+bir_tax_effort,BIR Tax Effort,2017,10.704586278293942,False
+bir_tax_effort,BIR Tax Effort,2018,10.686173932011584,False
+bir_tax_effort,BIR Tax Effort,2019,11.14623040885125,False
+bir_tax_effort,BIR Tax Effort,2020,10.868258737267997,False
+bir_tax_effort,BIR Tax Effort,2021,10.70622983872693,False
+bir_tax_effort,BIR Tax Effort,2022,10.603071997999583,False
+bir_tax_effort,BIR Tax Effort,2023,10.352187911865611,False
+bir_tax_effort,BIR Tax Effort,2024,10.782587615116995,True
+boc_tax_effort,BOC Tax Effort,1986,2.5252130384382903,False
+boc_tax_effort,BOC Tax Effort,1987,3.3439555612710934,False
+boc_tax_effort,BOC Tax Effort,1988,2.7479452766970582,False
+boc_tax_effort,BOC Tax Effort,1989,3.639067057430793,False
+boc_tax_effort,BOC Tax Effort,1990,3.742054296329517,False
+boc_tax_effort,BOC Tax Effort,1991,4.525152674057622,False
+boc_tax_effort,BOC Tax Effort,1992,4.72713964594677,False
+boc_tax_effort,BOC Tax Effort,1993,4.872205375214887,False
+boc_tax_effort,BOC Tax Effort,1994,4.222672263853655,False
+boc_tax_effort,BOC Tax Effort,1995,4.484137026941147,False
+boc_tax_effort,BOC Tax Effort,1996,4.21415573868033,False
+boc_tax_effort,BOC Tax Effort,1997,3.4182177513293768,False
+boc_tax_effort,BOC Tax Effort,1998,2.4950577261265785,False
+boc_tax_effort,BOC Tax Effort,1999,2.5838610046083534,False
+boc_tax_effort,BOC Tax Effort,2000,2.5694267976659946,False
+boc_tax_effort,BOC Tax Effort,2001,2.3912142267784873,False
+boc_tax_effort,BOC Tax Effort,2002,2.2123589846184286,False
+boc_tax_effort,BOC Tax Effort,2003,2.248755753748038,False
+boc_tax_effort,BOC Tax Effort,2004,2.3003982777242737,False
+boc_tax_effort,BOC Tax Effort,2005,2.3951873983097944,False
+boc_tax_effort,BOC Tax Effort,2006,3.0251661319255376,False
+boc_tax_effort,BOC Tax Effort,2007,2.9095842565179173,False
+boc_tax_effort,BOC Tax Effort,2008,3.232813842366326,False
+boc_tax_effort,BOC Tax Effort,2009,2.62569647005457,False
+boc_tax_effort,BOC Tax Effort,2010,2.7580441312203043,False
+boc_tax_effort,BOC Tax Effort,2011,2.613276002621395,False
+boc_tax_effort,BOC Tax Effort,2012,2.620710383871382,False
+boc_tax_effort,BOC Tax Effort,2013,2.5303736148254505,False
+boc_tax_effort,BOC Tax Effort,2014,2.7961066272872253,False
+boc_tax_effort,BOC Tax Effort,2015,2.635756239678131,False
+boc_tax_effort,BOC Tax Effort,2016,2.619316733332786,False
+boc_tax_effort,BOC Tax Effort,2017,2.7673712376786326,False
+boc_tax_effort,BOC Tax Effort,2018,3.2472204867122594,False
+boc_tax_effort,BOC Tax Effort,2019,3.2294006493215974,False
+boc_tax_effort,BOC Tax Effort,2020,2.9952081799568897,False
+boc_tax_effort,BOC Tax Effort,2021,3.3155210024808754,False
+boc_tax_effort,BOC Tax Effort,2022,3.915058930533456,False
+boc_tax_effort,BOC Tax Effort,2023,3.632597957453861,False
+boc_tax_effort,BOC Tax Effort,2024,3.4661619629042484,True
+non_tax_effort,Non-tax effort,1986,1.9851268936145545,False
+non_tax_effort,Non-tax effort,1987,2.2245435368551276,False
+non_tax_effort,Non-tax effort,1988,2.4727552663777916,False
+non_tax_effort,Non-tax effort,1989,2.839942155985339,False
+non_tax_effort,Non-tax effort,1990,2.3782421337471606,False
+non_tax_effort,Non-tax effort,1991,2.7064757463513085,False
+non_tax_effort,Non-tax effort,1992,2.2061931140250266,False
+non_tax_effort,Non-tax effort,1993,1.7971127535301765,False
+non_tax_effort,Non-tax effort,1994,3.3557334845267586,False
+non_tax_effort,Non-tax effort,1995,2.3294761291072525,False
+non_tax_effort,Non-tax effort,1996,1.7150258923506825,False
+non_tax_effort,Non-tax effort,1997,2.151818554470829,False
+non_tax_effort,Non-tax effort,1998,1.5077692436154693,False
+non_tax_effort,Non-tax effort,1999,1.3984997952731848,False
+non_tax_effort,Non-tax effort,2000,1.480112727434736,False
+non_tax_effort,Non-tax effort,2001,1.8356281546139244,False
+non_tax_effort,Non-tax effort,2002,1.626664238778822,False
+non_tax_effort,Non-tax effort,2003,1.8921707327728159,False
+non_tax_effort,Non-tax effort,2004,1.9112665557687596,False
+non_tax_effort,Non-tax effort,2005,1.8681549125714947,False
+non_tax_effort,Non-tax effort,2006,1.828601109442185,False
+non_tax_effort,Non-tax effort,2007,2.8287867830964997,False
+non_tax_effort,Non-tax effort,2008,1.9094679405535573,False
+non_tax_effort,Non-tax effort,2009,1.6874003378482119,False
+non_tax_effort,Non-tax effort,2010,1.215847637712592,False
+non_tax_effort,Non-tax effort,2011,1.5562471226438106,False
+non_tax_effort,Non-tax effort,2012,1.571806010178578,False
+non_tax_effort,Non-tax effort,2013,1.4969803992668267,False
+non_tax_effort,Non-tax effort,2014,1.4351742627963506,False
+non_tax_effort,Non-tax effort,2015,2.104687939012384,False
+non_tax_effort,Non-tax effort,2016,1.4242569844330741,False
+non_tax_effort,Non-tax effort,2017,1.3435929698692282,False
+non_tax_effort,Non-tax effort,2018,1.5565800847486706,False
+non_tax_effort,Non-tax effort,2019,1.5831105448485003,False
+non_tax_effort,Non-tax effort,2020,1.9425697064380132,False
+non_tax_effort,Non-tax effort,2021,1.3388114023127944,False
+non_tax_effort,Non-tax effort,2022,1.4784225284267076,False
+non_tax_effort,Non-tax effort,2023,1.6238551989936056,False
+non_tax_effort,Non-tax effort,2024,2.3380524881501863,True
+overall_surplus_deficit,Overall Surplus/(Deficit),1986,-4.510628593808496,False
+overall_surplus_deficit,Overall Surplus/(Deficit),1987,-2.147608886745859,False
+overall_surplus_deficit,Overall Surplus/(Deficit),1988,-2.54932510158439,False
+overall_surplus_deficit,Overall Surplus/(Deficit),1989,-1.8556160046854917,False
+overall_surplus_deficit,Overall Surplus/(Deficit),1990,-3.0291191672690876,False
+overall_surplus_deficit,Overall Surplus/(Deficit),1991,-1.8517067262310611,False
+overall_surplus_deficit,Overall Surplus/(Deficit),1992,-1.0357281677945125,False
+overall_surplus_deficit,Overall Surplus/(Deficit),1993,-1.3011607503730478,False
+overall_surplus_deficit,Overall Surplus/(Deficit),1994,0.8426717373988557,False
+overall_surplus_deficit,Overall Surplus/(Deficit),1995,0.5087789411619374,False
+overall_surplus_deficit,Overall Surplus/(Deficit),1996,0.2521255312547496,False
+overall_surplus_deficit,Overall Surplus/(Deficit),1997,0.0563933814670796,False
+overall_surplus_deficit,Overall Surplus/(Deficit),1998,-1.6407536373861262,False
+overall_surplus_deficit,Overall Surplus/(Deficit),1999,-3.335476976687741,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2000,-3.6297487460618107,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2001,-3.6532908935037565,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2002,-4.843997348337375,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2003,-4.236458121160058,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2004,-3.5135305552846754,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2005,-2.480496831645488,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2006,-0.989112584482252,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2007,-0.17283379759901168,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2008,-0.8461528253837379,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2009,-3.5580095893382007,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2010,-3.3454933494905297,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2011,-1.9493405805271486,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2012,-2.1954221038297255,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2013,-1.3614434893678546,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2014,-0.5534409822482252,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2015,-0.872688080695098,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2016,-2.3355367011901778,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2017,-2.117803118743279,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2018,-3.056408732181389,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2019,-3.3827250667374265,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2020,-7.639702846389684,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2021,-8.604055380054058,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2022,-7.3275592482046115,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2023,-6.219105681395664,False
+overall_surplus_deficit,Overall Surplus/(Deficit),2024,-5.695897270480457,True
+revenue_effort,Revenue Effort,1986,11.437500413296886,False
+revenue_effort,Revenue Effort,1987,13.27881768625095,False
+revenue_effort,Revenue Effort,1988,12.398490920017057,False
+revenue_effort,Revenue Effort,1989,14.452904500925786,False
+revenue_effort,Revenue Effort,1990,14.732852492265216,False
+revenue_effort,Revenue Effort,1991,15.51606409975245,False
+revenue_effort,Revenue Effort,1992,15.745066172997452,False
+revenue_effort,Revenue Effort,1993,15.477993933620827,False
+revenue_effort,Revenue Effort,1994,17.39362220582091,False
+revenue_effort,Revenue Effort,1995,16.59573136414259,False
+revenue_effort,Revenue Effort,1996,16.54166754763119,False
+revenue_effort,Revenue Effort,1997,17.01331348565936,False
+revenue_effort,Revenue Effort,1998,15.183233000453056,False
+revenue_effort,Revenue Effort,1999,14.293936881361278,False
+revenue_effort,Revenue Effort,2000,13.92168154874579,False
+revenue_effort,Revenue Effort,2001,14.007855791112,False
+revenue_effort,Revenue Effort,2002,13.0360466170959,False
+revenue_effort,Revenue Effort,2003,13.282225030832983,False
+revenue_effort,Revenue Effort,2004,13.1438879572026,False
+revenue_effort,Revenue Effort,2005,13.447203623239176,False
+revenue_effort,Revenue Effort,2006,14.95535296626112,False
+revenue_effort,Revenue Effort,2007,15.789404469024412,False
+revenue_effort,Revenue Effort,2008,14.942546859348257,False
+revenue_effort,Revenue Effort,2009,13.38682455766936,False
+revenue_effort,Revenue Effort,2010,12.851027481179356,False
+revenue_effort,Revenue Effort,2011,13.405494340257349,False
+revenue_effort,Revenue Effort,2012,13.877489015394936,False
+revenue_effort,Revenue Effort,2013,14.24073607538461,False
+revenue_effort,Revenue Effort,2014,14.451062462749118,False
+revenue_effort,Revenue Effort,2015,15.124298530766222,False
+revenue_effort,Revenue Effort,2016,14.511357675777962,False
+revenue_effort,Revenue Effort,2017,14.937392758766416,False
+revenue_effort,Revenue Effort,2018,15.604459026789517,False
+revenue_effort,Revenue Effort,2019,16.075009453658424,False
+revenue_effort,Revenue Effort,2020,15.90924206093414,False
+revenue_effort,Revenue Effort,2021,15.483994708871215,False
+revenue_effort,Revenue Effort,2022,16.09524479198189,False
+revenue_effort,Revenue Effort,2023,15.728277995927922,False
+revenue_effort,Revenue Effort,2024,16.70937465597926,True
+tax_effort,Tax Effort,1986,9.45237351968233,False
+tax_effort,Tax Effort,1987,11.054274149395821,False
+tax_effort,Tax Effort,1988,9.925735653639267,False
+tax_effort,Tax Effort,1989,11.612962344940449,False
+tax_effort,Tax Effort,1990,12.354610358518055,False
+tax_effort,Tax Effort,1991,12.809588353401141,False
+tax_effort,Tax Effort,1992,13.538873058972426,False
+tax_effort,Tax Effort,1993,13.680881180090648,False
+tax_effort,Tax Effort,1994,14.037888721294154,False
+tax_effort,Tax Effort,1995,14.266255235035338,False
+tax_effort,Tax Effort,1996,14.826641655280506,False
+tax_effort,Tax Effort,1997,14.861494931188531,False
+tax_effort,Tax Effort,1998,13.675463756837585,False
+tax_effort,Tax Effort,1999,12.89543708608809,False
+tax_effort,Tax Effort,2000,12.441568821311053,False
+tax_effort,Tax Effort,2001,12.172227636498075,False
+tax_effort,Tax Effort,2002,11.40938237831708,False
+tax_effort,Tax Effort,2003,11.390054298060168,False
+tax_effort,Tax Effort,2004,11.232621401433839,False
+tax_effort,Tax Effort,2005,11.57904871066768,False
+tax_effort,Tax Effort,2006,13.126751856818936,False
+tax_effort,Tax Effort,2007,12.960617685927911,False
+tax_effort,Tax Effort,2008,13.033078918794699,False
+tax_effort,Tax Effort,2009,11.699424219821147,False
+tax_effort,Tax Effort,2010,11.635179843466762,False
+tax_effort,Tax Effort,2011,11.849247217613538,False
+tax_effort,Tax Effort,2012,12.305683005216357,False
+tax_effort,Tax Effort,2013,12.743755676117782,False
+tax_effort,Tax Effort,2014,13.01588819995277,False
+tax_effort,Tax Effort,2015,13.019610591753839,False
+tax_effort,Tax Effort,2016,13.087100691344888,False
+tax_effort,Tax Effort,2017,13.593799788897186,False
+tax_effort,Tax Effort,2018,14.047879949421539,False
+tax_effort,Tax Effort,2019,14.491898908809924,False
+tax_effort,Tax Effort,2020,13.966672354496126,False
+tax_effort,Tax Effort,2021,14.145183306558422,False
+tax_effort,Tax Effort,2022,14.616822263555182,False
+tax_effort,Tax Effort,2023,14.104422796934319,False
+tax_effort,Tax Effort,2024,14.371322167829076,True
+total_expenditures,Total Expenditures,1986,15.94812900710538,False
+total_expenditures,Total Expenditures,1987,15.426426572996807,False
+total_expenditures,Total Expenditures,1988,14.947816021601449,False
+total_expenditures,Total Expenditures,1989,16.30852050561128,False
+total_expenditures,Total Expenditures,1990,17.761971659534304,False
+total_expenditures,Total Expenditures,1991,17.367770825983513,False
+total_expenditures,Total Expenditures,1992,16.780794340791964,False
+total_expenditures,Total Expenditures,1993,16.779154683993873,False
+total_expenditures,Total Expenditures,1994,16.550950468422055,False
+total_expenditures,Total Expenditures,1995,16.08695242298065,False
+total_expenditures,Total Expenditures,1996,16.28954201637644,False
+total_expenditures,Total Expenditures,1997,16.95692010419228,False
+total_expenditures,Total Expenditures,1998,16.82398663783918,False
+total_expenditures,Total Expenditures,1999,17.629413858049016,False
+total_expenditures,Total Expenditures,2000,17.551430294807602,False
+total_expenditures,Total Expenditures,2001,17.66114668461576,False
+total_expenditures,Total Expenditures,2002,17.880043965433277,False
+total_expenditures,Total Expenditures,2003,17.51868315199304,False
+total_expenditures,Total Expenditures,2004,16.657418512487276,False
+total_expenditures,Total Expenditures,2005,15.927700454884663,False
+total_expenditures,Total Expenditures,2006,15.944465550743372,False
+total_expenditures,Total Expenditures,2007,15.962238266623425,False
+total_expenditures,Total Expenditures,2008,15.788699684731997,False
+total_expenditures,Total Expenditures,2009,16.94483414700756,False
+total_expenditures,Total Expenditures,2010,16.196520830669886,False
+total_expenditures,Total Expenditures,2011,15.354834920784496,False
+total_expenditures,Total Expenditures,2012,16.07291111922466,False
+total_expenditures,Total Expenditures,2013,15.602179564752463,False
+total_expenditures,Total Expenditures,2014,15.004503444997344,False
+total_expenditures,Total Expenditures,2015,15.99698661146132,False
+total_expenditures,Total Expenditures,2016,16.846894376968137,False
+total_expenditures,Total Expenditures,2017,17.055195877509696,False
+total_expenditures,Total Expenditures,2018,18.660867758970905,False
+total_expenditures,Total Expenditures,2019,19.45773452039585,False
+total_expenditures,Total Expenditures,2020,23.548944907323826,False
+total_expenditures,Total Expenditures,2021,24.088050088925275,False
+total_expenditures,Total Expenditures,2022,23.422804040186502,False
+total_expenditures,Total Expenditures,2023,21.947383677323586,False
+total_expenditures,Total Expenditures,2024,22.40527192645972,True
